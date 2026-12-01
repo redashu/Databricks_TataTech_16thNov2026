@@ -19,3 +19,13 @@
 ### Databricks Genie family 
 
 <img src="ai3.png">
+
+### AI / BI understanding 
+
+<img src="ai4.png">
+
+### AI / BI data prepation 
+
+
+<img src="ai7.png">
+
