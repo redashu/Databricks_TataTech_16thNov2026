@@ -15,3 +15,8 @@
 ### databricks lakeflow connectors 
 
 [check](https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/)
+
+
+### databricks CLI 
+
+[go](https://docs.databricks.com/aws/en/dev-tools/cli/)
