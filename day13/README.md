@@ -16,3 +16,7 @@
 ## basic info about Azure synapse
 
 <img src="syn1.png">
+
+### understanding migration to databricks points 
+
+<img src="syn2.png">
