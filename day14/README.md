@@ -9,3 +9,7 @@
 - will give storage account (ADLS) role to access connector for read/write 
 
 <img src="mig2.png">
+
+### External data options in databricks 
+
+<img src="mig3.png">
