@@ -10,3 +10,6 @@
 
 <img src="final.png">
 
+### few new things to be taken 
+
+<img src="final1.png">
