@@ -20,3 +20,8 @@
 ### databricks CLI 
 
 [go](https://docs.databricks.com/aws/en/dev-tools/cli/)
+
+### databricks cicd Operations docs 
+
+[click](https://docs.databricks.com/aws/en/getting-started/starter-journey/ci-cd-devops)
+
