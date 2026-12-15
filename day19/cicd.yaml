@@ -18,7 +18,7 @@ jobs:
     environment: tata-day19
     env:
       DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
-      DATABRICKS_TOKEN_ASHU: ${{ secrets.DATABRICKS_TOKEN_ASHU }}
+      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN_ASHU }}
 
     steps:
       - name: Checkout repository
@@ -33,5 +33,5 @@ jobs:
             echo "Checking Databricks CLI version"
             databricks --version
 
-      - name: checking databricks auth profile name
-        run: databricks auth profiles 
+      - name: checking databricks auth profile name verify 
+        run: databricks workspace  list / 
