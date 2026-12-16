@@ -28,9 +28,7 @@ The university wants to modernize its analytics platform using Azure Databricks.
 
 ## 2. Proposed Architecture
 
-```
-[Architecture diagram - arch1.png]
-```
+<img src="arch1.png">
 
 ---
 
@@ -214,9 +212,7 @@ Ask participants to test questions such as:
 
 Ask participants to build an AI/BI dashboard using the governed Gold data and metric views.
 
-```
-[Dashboard architecture - arch2.png]
-```
+<img src="arch2.png">
 
 ---
 
